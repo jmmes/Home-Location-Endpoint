@@ -1,0 +1,12 @@
+/var/log/home-location-endpoint/*.log {
+    daily
+    rotate 14
+    maxsize 16M
+    compress
+    delaycompress
+    missingok
+    notifempty
+    copytruncate
+    su home-location home-location
+    create 0600 home-location home-location
+}

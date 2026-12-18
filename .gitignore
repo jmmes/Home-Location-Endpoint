@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+backups/
+*.egg-info/
+*.mobileconfig
+*.crt
+*.key
+*.der
+*.zip
+*.tar.gz
